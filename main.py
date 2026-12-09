@@ -1,17 +1,17 @@
 from pathlib import Path
 
-ENTRY = (
-    "At midnight, toss the hot noodles with one heaped spoon of XO sauce"
-    "\u2014dried scallop, shrimp and chili in glossy oil\u2014"
-    "until every strand is brick-red, savory, restaurant-grade."
+TEXT = (
+    "Melt one Japanese curry-roux cube into the hot broth, stir 30 seconds, "
+    "and thin salty soup becomes glossy, spice-dark, restaurant-grade "
+    "curry ramen coating every strand."
 )
 
 
-def main() -> None:
-    output = Path("/output/entry.txt")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(ENTRY, encoding="utf-8")
+def write_entry() -> None:
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(TEXT, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
